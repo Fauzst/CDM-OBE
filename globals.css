@@ -134,10 +134,15 @@ body {
     background-color: transparent;
     color: #ffffff;
     border: 2px solid #ffd700;
-    padding: 10px 25px; border-radius: 25px; font-size: 1rem;
-    font-weight: bold; cursor: pointer; transition: all 0.3s ease;
+    padding: 10px 25px; 
+    border-radius: 25px; 
+    font-size: 1rem;
+    font-weight: bold; 
+    cursor: pointer; 
+    transition: all 0.3s ease;
     box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-    margin-bottom: 35px; align-self: flex-start; 
+    margin-bottom: 35px; 
+    align-self: flex-start; 
 }
 .learn-more-btn:hover { 
     background-color: #ffd700; 
